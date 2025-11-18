@@ -246,3 +246,4 @@ int main() {
     return 0;
 }
 // ToDo：实操、平时分的输入
+// ToDo：根据分数线判断学校
